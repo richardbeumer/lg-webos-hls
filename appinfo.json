@@ -1,0 +1,8 @@
+{
+  "id": "com.example.hlsplayer",
+  "version": "1.0.0",
+  "title": "HLS Player",
+  "type": "web",
+  "main": "index.html",
+  "icon": "icon.png"
+}

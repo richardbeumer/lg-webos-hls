@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HLS Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>HLS Player</h1>
+    <div class="controls">
+      <input id="m3uurl" type="text" placeholder="Paste .m3u URL" />
+      <button id="loadm3u">Load M3U</button>
+    </div>
+    <video id="video" controls playsinline></video>
+    <div id="message"></div>
+    <div id="playlist"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <script src="app.js"></script>
+</body>
+</html>
